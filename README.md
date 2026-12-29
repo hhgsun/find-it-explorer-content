@@ -1,9 +1,9 @@
-# dapegames-content
+# find-it-explorer-content
 
-Files that Dape Games' games download while they are played, served by GitHub Pages at https://content.dapegames.com/ .
-One folder per game:
+Files that Find It: Explorer! downloads while it is played, served by GitHub Pages at
+https://find-it-explorer-content.dapegames.com/ .
 
-- `find-it-explorer/levels/<id>/`: level videos of Find It: Explorer!
+- `levels/<id>/`: the videos of the later levels
 
-Published by each game's own repository. Do not edit the files here: the next publish overwrites them.
+Published by the game's own repository. Do not edit the files here: the next publish overwrites them.
 Pages serves plain files only, so no Git LFS in this repository.
