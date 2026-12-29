@@ -1,0 +1,114 @@
+{
+  "ar": {
+    "map.perili": "القصر المسكون",
+    "story.perili.title": "سحر منتصف الليل",
+    "story.perili.text": "هسس، أيها المستكشف! أشباح هذا القصر اللطيفة محبوسة هنا بسبب سحر. أحضّر الجرعة التي ستحررها، لكن المكوّنات متناثرة في كل أنحاء القصر. يجب أن نجدها كلها قبل أن تدق الساعة منتصف الليل!",
+    "story.perili.task": "اعثر على الأشياء السحرية التي تحرر الأشباح.",
+    "story.perili.done": "الأشباح حرّة! ولتشكرك تريد أن تخيفك مرة أخيرة. بووو!"
+  },
+  "de": {
+    "map.perili": "Spukvilla",
+    "story.perili.title": "Der Mitternachtszauber",
+    "story.perili.text": "Pssst, Entdecker! Die lieben Geister dieser Villa sind durch einen Zauber hier gefangen. Ich braue den Trank, der sie befreit, aber die Zutaten sind in der ganzen Villa verstreut. Wir müssen alle finden, bevor es Mitternacht schlägt!",
+    "story.perili.task": "Finde die magischen Gegenstände, die die Geister befreien.",
+    "story.perili.done": "Die Geister sind frei! Zum Dank wollen sie dich ein letztes Mal erschrecken. Buh!"
+  },
+  "el": {
+    "map.perili": "Στοιχειωμένη έπαυλη",
+    "story.perili.title": "Τα μάγια του μεσονυχτίου",
+    "story.perili.text": "Σσσς, Εξερευνητή! Τα συμπαθητικά φαντάσματα της έπαυλης έχουν παγιδευτεί εδώ από μάγια. Φτιάχνω το φίλτρο που θα τα ελευθερώσει, αλλά τα υλικά είναι σκορπισμένα παντού. Πρέπει να τα βρούμε όλα πριν χτυπήσει μεσάνυχτα!",
+    "story.perili.task": "Βρες τα μαγικά αντικείμενα που ελευθερώνουν τα φαντάσματα.",
+    "story.perili.done": "Τα φαντάσματα είναι ελεύθερα! Για να σε ευχαριστήσουν, θέλουν να σε τρομάξουν μια τελευταία φορά. Μπου!"
+  },
+  "en": {
+    "map.perili": "Haunted Mansion",
+    "story.perili.title": "The Midnight Spell",
+    "story.perili.text": "Shhh, Explorer! The friendly ghosts of this mansion are trapped here by a spell. I am brewing the potion that will set them free, but the ingredients are scattered all over the mansion. We must find them all before the clock strikes midnight!",
+    "story.perili.task": "Find the magical objects that will free the ghosts.",
+    "story.perili.done": "The ghosts are free! To thank you, they want to scare you one last time. Boo!"
+  },
+  "es": {
+    "map.perili": "Mansión encantada",
+    "story.perili.title": "El hechizo de medianoche",
+    "story.perili.text": "¡Chis, explorador! Los simpáticos fantasmas de esta mansión están atrapados por un hechizo. Preparo la poción que los liberará, pero los ingredientes están repartidos por toda la mansión. ¡Hay que encontrarlos todos antes de que den las doce!",
+    "story.perili.task": "Encuentra los objetos mágicos que liberarán a los fantasmas.",
+    "story.perili.done": "¡Los fantasmas son libres! Para darte las gracias quieren asustarte una última vez. ¡Buuu!"
+  },
+  "fr": {
+    "map.perili": "Manoir hanté",
+    "story.perili.title": "Le sort de minuit",
+    "story.perili.text": "Chut, explorateur ! Les gentils fantômes de ce manoir sont prisonniers d'un sort. Je prépare la potion qui les libérera, mais les ingrédients sont éparpillés dans tout le manoir. Il faut tous les trouver avant que minuit sonne !",
+    "story.perili.task": "Trouve les objets magiques qui libéreront les fantômes.",
+    "story.perili.done": "Les fantômes sont libres ! Pour te remercier, ils veulent te faire peur une dernière fois. Bouh !"
+  },
+  "hi": {
+    "map.perili": "भूतिया हवेली",
+    "story.perili.title": "आधी रात का जादू",
+    "story.perili.text": "श्श्श, खोजी! इस हवेली के प्यारे भूत एक जादू की वजह से यहाँ फँसे हैं। मैं उन्हें आज़ाद करने वाला काढ़ा बना रही हूँ, पर उसकी चीज़ें पूरी हवेली में बिखरी हैं। आधी रात बजने से पहले हमें सब ढूँढना है!",
+    "story.perili.task": "भूतों को आज़ाद करने वाली जादुई चीज़ें ढूँढो।",
+    "story.perili.done": "भूत आज़ाद हैं! शुक्रिया कहने के लिए वे तुम्हें आख़िरी बार डराना चाहते हैं। भूऽऽ!"
+  },
+  "id": {
+    "map.perili": "Rumah Hantu",
+    "story.perili.title": "Sihir Tengah Malam",
+    "story.perili.text": "Ssst, Penjelajah! Hantu-hantu lucu di rumah ini terjebak karena sihir. Aku sedang membuat ramuan untuk membebaskan mereka, tapi bahannya tersebar di seluruh rumah. Kita harus menemukan semuanya sebelum jam berdentang tengah malam!",
+    "story.perili.task": "Temukan benda ajaib yang membebaskan para hantu.",
+    "story.perili.done": "Para hantu bebas! Sebagai terima kasih, mereka ingin menakutimu sekali lagi. Buu!"
+  },
+  "it": {
+    "map.perili": "Villa Stregata",
+    "story.perili.title": "L'incantesimo di mezzanotte",
+    "story.perili.text": "Shhh, esploratore! I simpatici fantasmi di questa villa sono intrappolati da un incantesimo. Sto preparando la pozione che li libererà, ma gli ingredienti sono sparsi per tutta la villa. Dobbiamo trovarli tutti prima che scocchi la mezzanotte!",
+    "story.perili.task": "Trova gli oggetti magici che libereranno i fantasmi.",
+    "story.perili.done": "I fantasmi sono liberi! Per ringraziarti vogliono spaventarti un'ultima volta. Buu!"
+  },
+  "ja": {
+    "map.perili": "お化け屋敷",
+    "story.perili.title": "真夜中の魔法",
+    "story.perili.text": "しーっ、たんけんか！この屋敷のかわいいおばけたちは、魔法でここに閉じこめられているの。自由にする薬を作っているけれど、材料が屋敷中に散らばっているの。時計が真夜中を打つ前に全部見つけなきゃ！",
+    "story.perili.task": "おばけを自由にする魔法の品を見つけよう。",
+    "story.perili.done": "おばけたちは自由になった！お礼に、最後にもう一度おどかしたいんだって。ばあ！"
+  },
+  "ko": {
+    "map.perili": "유령 저택",
+    "story.perili.title": "한밤의 마법",
+    "story.perili.text": "쉿, 탐험가님! 이 저택의 귀여운 유령들이 마법 때문에 갇혀 있어요. 유령들을 풀어 줄 물약을 만들고 있는데 재료가 저택 곳곳에 흩어졌어요. 시계가 자정을 알리기 전에 모두 찾아야 해요!",
+    "story.perili.task": "유령을 풀어 줄 마법 물건을 찾으세요.",
+    "story.perili.done": "유령들이 자유로워졌어요! 고마운 마음에 마지막으로 한 번 더 놀라게 하고 싶대요. 어흥!"
+  },
+  "pt-BR": {
+    "map.perili": "Mansão Assombrada",
+    "story.perili.title": "O feitiço da meia-noite",
+    "story.perili.text": "Psiu, explorador! Os fantasminhas desta mansão estão presos aqui por um feitiço. Estou fazendo a poção que vai libertá-los, mas os ingredientes estão espalhados por toda a mansão. Precisamos achar tudo antes da meia-noite!",
+    "story.perili.task": "Encontre os objetos mágicos que libertam os fantasmas.",
+    "story.perili.done": "Os fantasmas estão livres! Para agradecer, querem assustar você uma última vez. Buu!"
+  },
+  "pt-PT": {
+    "map.perili": "Mansão Assombrada",
+    "story.perili.title": "O feitiço da meia-noite",
+    "story.perili.text": "Chiu, explorador! Os simpáticos fantasmas desta mansão estão presos aqui por um feitiço. Estou a preparar a poção que os vai libertar, mas os ingredientes estão espalhados por toda a mansão. Temos de os encontrar todos antes da meia-noite!",
+    "story.perili.task": "Encontra os objetos mágicos que libertam os fantasmas.",
+    "story.perili.done": "Os fantasmas estão livres! Para agradecer, querem assustar-te uma última vez. Buu!"
+  },
+  "ru": {
+    "map.perili": "Дом с привидениями",
+    "story.perili.title": "Полуночные чары",
+    "story.perili.text": "Тсс, исследователь! Милые привидения этого дома заперты здесь чарами. Я варю зелье, которое их освободит, но ингредиенты разбросаны по всему дому. Нужно найти всё, пока часы не пробили полночь!",
+    "story.perili.task": "Найди волшебные предметы, которые освободят привидений.",
+    "story.perili.done": "Привидения свободны! В благодарность они хотят напугать тебя в последний раз. Бу!"
+  },
+  "tr": {
+    "map.perili": "Perili Köşk",
+    "story.perili.title": "Gece Yarısı Büyüsü",
+    "story.perili.text": "Şşşt, Kâşif! Bu köşkün sevimli hayaletleri bir büyü yüzünden burada mahsur kalmış. Onları özgür bırakacak iksiri hazırlıyorum ama malzemeler köşkün dört bir yanına dağılmış. Saat gece yarısını vurmadan hepsini bulmalıyız!",
+    "story.perili.task": "Hayaletleri özgür bırakacak büyülü nesneleri bul.",
+    "story.perili.done": "Hayaletler özgür! Sana teşekkür etmek için son bir kez korkutmak istiyorlar. Bööö!"
+  },
+  "zh-Hans": {
+    "map.perili": "鬼屋",
+    "story.perili.title": "午夜魔法",
+    "story.perili.text": "嘘，探险家！这座鬼屋里可爱的幽灵被魔法困住了。我正在调制能让他们自由的药水，可材料散落在屋子各处。我们必须在午夜钟声敲响前全部找到！",
+    "story.perili.task": "找到能让幽灵自由的魔法物品。",
+    "story.perili.done": "幽灵自由了！为了感谢你，他们想最后再吓你一次。哇！"
+  }
+}

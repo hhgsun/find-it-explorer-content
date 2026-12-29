@@ -1,0 +1,114 @@
+{
+  "ar": {
+    "map.yilbasi": "بيت عيد الميلاد",
+    "story.yilbasi.title": "أنقذ عيد الميلاد",
+    "story.yilbasi.text": "هو هو هو! أيها المستكشف، لدينا مشكلة صغيرة! علقت في المدخنة وأنا أستعد لتوزيع الهدايا! لن تتمكن Luna وMilo من إنهاء التجهيزات وحدهما. ساعدنا في العثور على الهدايا واللوازم المفقودة. لا نريد أن يبقى طفل بلا هدية!",
+    "story.yilbasi.task": "أكمل تجهيزات عيد الميلاد.",
+    "story.yilbasi.done": "كل الهدايا جاهزة! وأخرجنا Bongo من المدخنة أيضًا!"
+  },
+  "de": {
+    "map.yilbasi": "Weihnachtshaus",
+    "story.yilbasi.title": "Rette Weihnachten",
+    "story.yilbasi.text": "Ho ho ho! Entdecker, wir haben ein kleines Problem! Als ich die Geschenke verteilen wollte, bin ich im Schornstein stecken geblieben! Luna und Milo schaffen die Vorbereitungen nicht allein. Hilf uns, die fehlenden Geschenke und Sachen zu finden. Kein Kind soll leer ausgehen!",
+    "story.yilbasi.task": "Schließe die Weihnachtsvorbereitungen ab.",
+    "story.yilbasi.done": "Alle Geschenke sind bereit! Und Bongo haben wir auch aus dem Schornstein geholt!"
+  },
+  "el": {
+    "map.yilbasi": "Χριστουγεννιάτικο σπίτι",
+    "story.yilbasi.title": "Σώσε τα Χριστούγεννα",
+    "story.yilbasi.text": "Χο χο χο! Εξερευνητή, έχουμε ένα μικρό πρόβλημα! Σφήνωσα στην καμινάδα την ώρα που ετοιμαζόμουν να μοιράσω τα δώρα! Η Luna και ο Milo δεν προλαβαίνουν μόνοι τους. Βοήθησέ μας να βρούμε τα χαμένα δώρα και υλικά. Κανένα παιδί να μη μείνει χωρίς δώρο!",
+    "story.yilbasi.task": "Ολοκλήρωσε τις χριστουγεννιάτικες ετοιμασίες.",
+    "story.yilbasi.done": "Όλα τα δώρα είναι έτοιμα! Και βγάλαμε και τον Bongo από την καμινάδα!"
+  },
+  "en": {
+    "map.yilbasi": "Christmas House",
+    "story.yilbasi.title": "Save Christmas",
+    "story.yilbasi.text": "Ho ho ho! Explorer, we have a little problem! I got stuck in the chimney while getting ready to deliver the presents! Luna and Milo can't finish the preparations on their own. Help us find the missing presents and supplies. No child should go without a gift!",
+    "story.yilbasi.task": "Finish the Christmas preparations.",
+    "story.yilbasi.done": "All the presents are ready! And we even got Bongo out of the chimney!"
+  },
+  "es": {
+    "map.yilbasi": "Casa de Navidad",
+    "story.yilbasi.title": "Salva la Navidad",
+    "story.yilbasi.text": "¡Jo, jo, jo! ¡Explorador, tenemos un pequeño problema! ¡Me quedé atascado en la chimenea al ir a repartir los regalos! Luna y Milo no pueden con todo solos. Ayúdanos a encontrar los regalos y las cosas perdidas. ¡Que ningún niño se quede sin regalo!",
+    "story.yilbasi.task": "Completa los preparativos de Navidad.",
+    "story.yilbasi.done": "¡Todos los regalos están listos! ¡Y además sacamos a Bongo de la chimenea!"
+  },
+  "fr": {
+    "map.yilbasi": "Maison de Noël",
+    "story.yilbasi.title": "Sauve Noël",
+    "story.yilbasi.text": "Ho ho ho ! Explorateur, nous avons un petit problème ! En me préparant à distribuer les cadeaux, je me suis coincé dans la cheminée ! Luna et Milo n'y arriveront pas tout seuls. Aide-nous à trouver les cadeaux et le matériel perdus. Aucun enfant ne doit rester sans cadeau !",
+    "story.yilbasi.task": "Termine les préparatifs de Noël.",
+    "story.yilbasi.done": "Tous les cadeaux sont prêts ! Et nous avons même sorti Bongo de la cheminée !"
+  },
+  "hi": {
+    "map.yilbasi": "क्रिसमस का घर",
+    "story.yilbasi.title": "क्रिसमस बचाओ",
+    "story.yilbasi.text": "हो हो हो! खोजी, एक छोटी सी परेशानी है! तोहफ़े बाँटने की तैयारी में मैं चिमनी में फँस गया! Luna और Milo अकेले तैयारी पूरी नहीं कर पाएँगे। खोए तोहफ़े और सामान ढूँढने में हमारी मदद करो। कोई बच्चा तोहफ़े के बिना न रहे!",
+    "story.yilbasi.task": "क्रिसमस की तैयारी पूरी करो।",
+    "story.yilbasi.done": "सारे तोहफ़े तैयार हैं! और हमने Bongo को भी चिमनी से निकाल लिया!"
+  },
+  "id": {
+    "map.yilbasi": "Rumah Natal",
+    "story.yilbasi.title": "Selamatkan Natal",
+    "story.yilbasi.text": "Ho ho ho! Penjelajah, ada masalah kecil! Aku terjepit di cerobong saat bersiap membagikan hadiah! Luna dan Milo tidak sanggup menyelesaikannya berdua. Bantu kami menemukan hadiah dan perlengkapan yang hilang. Jangan sampai ada anak tanpa hadiah!",
+    "story.yilbasi.task": "Selesaikan persiapan Natal.",
+    "story.yilbasi.done": "Semua hadiah siap! Dan kami juga mengeluarkan Bongo dari cerobong!"
+  },
+  "it": {
+    "map.yilbasi": "Casa di Natale",
+    "story.yilbasi.title": "Salva il Natale",
+    "story.yilbasi.text": "Oh oh oh! Esploratore, abbiamo un piccolo problema! Mi sono incastrato nel camino mentre stavo per consegnare i regali! Luna e Milo da soli non ce la fanno. Aiutaci a trovare i regali e le cose perdute. Nessun bambino resti senza regalo!",
+    "story.yilbasi.task": "Completa i preparativi di Natale.",
+    "story.yilbasi.done": "Tutti i regali sono pronti! E abbiamo anche tirato fuori Bongo dal camino!"
+  },
+  "ja": {
+    "map.yilbasi": "クリスマスの家",
+    "story.yilbasi.title": "クリスマスを救え",
+    "story.yilbasi.text": "ホーホーホー！たんけんか、ちょっと問題があるんだ！プレゼントを配る準備をしていたら、煙突にはさまっちゃった！LunaとMiloだけでは準備が間に合わない。なくなったプレゼントと道具を探すのを手伝って。みんなにプレゼントをとどけよう！",
+    "story.yilbasi.task": "クリスマスの準備を終わらせよう。",
+    "story.yilbasi.done": "プレゼントは全部そろった！おまけにBongoも煙突から出られたよ！"
+  },
+  "ko": {
+    "map.yilbasi": "크리스마스 하우스",
+    "story.yilbasi.title": "크리스마스를 구해 줘",
+    "story.yilbasi.text": "호호호! 탐험가, 작은 문제가 생겼어! 선물을 나눠 주려다가 굴뚝에 끼어 버렸어! Luna와 Milo 둘이서는 준비를 끝낼 수 없어. 사라진 선물과 재료를 찾게 도와줘. 선물을 못 받는 아이가 없어야 해!",
+    "story.yilbasi.task": "크리스마스 준비를 마치세요.",
+    "story.yilbasi.done": "선물이 모두 준비됐어요! 게다가 Bongo도 굴뚝에서 꺼냈어요!"
+  },
+  "pt-BR": {
+    "map.yilbasi": "Casa de Natal",
+    "story.yilbasi.title": "Salve o Natal",
+    "story.yilbasi.text": "Ho ho ho! Explorador, temos um probleminha! Fiquei preso na chaminé quando ia entregar os presentes! Luna e Milo não dão conta sozinhos. Ajude a gente a achar os presentes e materiais perdidos. Nenhuma criança pode ficar sem presente!",
+    "story.yilbasi.task": "Termine os preparativos de Natal.",
+    "story.yilbasi.done": "Todos os presentes estão prontos! E ainda tiramos o Bongo da chaminé!"
+  },
+  "pt-PT": {
+    "map.yilbasi": "Casa de Natal",
+    "story.yilbasi.title": "Salva o Natal",
+    "story.yilbasi.text": "Ho ho ho! Explorador, temos um probleminha! Fiquei preso na chaminé quando ia distribuir os presentes! A Luna e o Milo não conseguem sozinhos. Ajuda-nos a encontrar os presentes e materiais perdidos. Nenhuma criança pode ficar sem presente!",
+    "story.yilbasi.task": "Termina os preparativos de Natal.",
+    "story.yilbasi.done": "Todos os presentes estão prontos! E ainda tirámos o Bongo da chaminé!"
+  },
+  "ru": {
+    "map.yilbasi": "Рождественский домик",
+    "story.yilbasi.title": "Спаси Рождество",
+    "story.yilbasi.text": "Хо-хо-хо! Исследователь, у нас маленькая проблема! Я собирался разносить подарки и застрял в трубе! Luna и Milo одни не справятся. Помоги нам найти пропавшие подарки и вещи. Ни один ребёнок не должен остаться без подарка!",
+    "story.yilbasi.task": "Закончи рождественские приготовления.",
+    "story.yilbasi.done": "Все подарки готовы! И Bongo мы тоже вытащили из трубы!"
+  },
+  "tr": {
+    "map.yilbasi": "Yılbaşı Evi",
+    "story.yilbasi.title": "Yılbaşını Kurtar",
+    "story.yilbasi.text": "Ho ho ho! Kâşif, küçük bir sorunumuz var! Hediyeleri dağıtmaya hazırlanırken bacaya sıkıştım! Luna ve Milo hazırlıkları tek başlarına yetiştiremeyecek. Kayıp hediyeleri ve malzemeleri bulmamıza yardım et. Hiçbir çocuk hediyesiz kalmasın!",
+    "story.yilbasi.task": "Yılbaşı hazırlıklarını tamamla.",
+    "story.yilbasi.done": "Bütün hediyeler hazır! Üstelik Bongo’yu da bacadan çıkardık!"
+  },
+  "zh-Hans": {
+    "map.yilbasi": "圣诞小屋",
+    "story.yilbasi.title": "拯救圣诞节",
+    "story.yilbasi.text": "嚯嚯嚯！探险家，我们遇到了一个小问题！我正准备去送礼物，结果卡在烟囱里了！Luna 和 Milo 两个人忙不过来。帮我们找到丢失的礼物和材料吧。每个孩子都要收到礼物！",
+    "story.yilbasi.task": "完成圣诞节的准备工作。",
+    "story.yilbasi.done": "所有礼物都准备好了！我们还把 Bongo 从烟囱里救了出来！"
+  }
+}
